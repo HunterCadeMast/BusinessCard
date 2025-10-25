@@ -1,0 +1,40 @@
+body {
+  background-color: grey;
+  font-family: Merriweather;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.elements {
+  background-color: white;
+  width: 75rem;
+  height: 800px;
+  border-radius: 3.125rem;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.2);
+  transform-style: preserve-3d;
+  transition: transform 0.3s ease;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.elements:hover {
+  transform: rotateY(10deg) rotateX(5deg);
+}
+
+header > img {
+  width: 30rem;
+  height: 30rem;
+  border-radius: 3.125rem;
+  padding: 30px 30px;
+}
+
+footer > div > img {
+  width: 100px;
+  height: 100px;
+  padding-left: 20px;
+}
